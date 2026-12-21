@@ -5,6 +5,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-21
+
+### Added
+- Dependabot configuration for Go modules, GitHub Actions, and Docker.
+- `govulncheck` vulnerability scanning in CI and release workflows.
+
+### Changed
+- Updated the Go toolchain and Docker builder image to Go 1.26.12.
+- Updated Go module and GitHub Actions dependencies.
+
 ## [1.1.0] - 2026-09-28
 
 ### Added
@@ -123,6 +133,7 @@ _**The tunesday CLI and standalone browser player have been removed.**
 - Deployment is now a single web service in Docker behind Caddy; the
   Makefile builds only the server.
 
+[1.1.1]: https://github.com/daum3ns/tunesday/releases/tag/v1.1.1
 [1.1.0]: https://github.com/daum3ns/tunesday/releases/tag/v1.1.0
 [1.0.3]: https://github.com/daum3ns/tunesday/releases/tag/v1.0.3
 [1.0.2]: https://github.com/daum3ns/tunesday/releases/tag/v1.0.2
